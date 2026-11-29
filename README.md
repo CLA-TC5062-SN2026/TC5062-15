@@ -128,6 +128,18 @@ No incluyas valores secretos en documentación ni en Git. Los valores abajo desc
 | BASIC_PITCH_PYTHON | Backend | Ruta opcional a Python para el motor de audio | Si se omite, usa backend/.venv |
 | VITE_API_URL | Frontend | Prefijo base del API | /v1 |
 
+## Capturas de la aplicación
+
+Las capturas, tomadas de la ejecución local, muestran las vistas principales de Audio2Score.
+
+![Inicio de sesión](S11_A1/capturas/login.png)
+
+![Lista de proyectos con datos de demo](S11_A1/capturas/proyectos.png)
+
+![Detalle de proyecto y estado del procesamiento](S11_A1/capturas/detalle_proyecto.png)
+
+![Transcripción, audio y partitura](S11_A1/capturas/transcripcion.png)
+
 ## Video de demostración
 
 El video está alojado en Drive porque supera el límite de tamaño de GitHub. Consulta el enlace en `S11_A1/demo_link.txt`.
